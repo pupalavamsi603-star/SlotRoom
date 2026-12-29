@@ -1,4 +1,4 @@
-# SlotRoom
+# SlotRoom 
 
 SlotRoom schedules an academic week for multiple departments using OR-Tools CP-SAT. The built-in dataset models Computer Science and Electronics & Communication, with four student batches and shared instructors.
 

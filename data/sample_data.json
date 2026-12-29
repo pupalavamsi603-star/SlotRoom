@@ -1,0 +1,929 @@
+{
+  "name": "Engineering · Sample dataset",
+  "departments": [
+    {
+      "id": "cse",
+      "name": "Computer Science"
+    },
+    {
+      "id": "ece",
+      "name": "Electronics & Communication"
+    }
+  ],
+  "batches": [
+    {
+      "id": "cs-a",
+      "name": "CSE Year 2 · A",
+      "department_id": "cse"
+    },
+    {
+      "id": "cs-b",
+      "name": "CSE Year 2 · B",
+      "department_id": "cse"
+    },
+    {
+      "id": "ec-a",
+      "name": "ECE Year 2 · A",
+      "department_id": "ece"
+    },
+    {
+      "id": "ec-b",
+      "name": "ECE Year 2 · B",
+      "department_id": "ece"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "DS",
+      "name": "Data Structures",
+      "kind": "theory",
+      "duration": 1
+    },
+    {
+      "id": "DB",
+      "name": "Database Systems",
+      "kind": "theory",
+      "duration": 1
+    },
+    {
+      "id": "DL",
+      "name": "Data Structures Lab",
+      "kind": "lab",
+      "duration": 2
+    },
+    {
+      "id": "SC",
+      "name": "Signals & Systems",
+      "kind": "theory",
+      "duration": 1
+    },
+    {
+      "id": "DE",
+      "name": "Digital Electronics",
+      "kind": "theory",
+      "duration": 1
+    },
+    {
+      "id": "EL",
+      "name": "Electronics Lab",
+      "kind": "lab",
+      "duration": 2
+    },
+    {
+      "id": "MA",
+      "name": "Engineering Mathematics",
+      "kind": "theory",
+      "duration": 1
+    },
+    {
+      "id": "ES",
+      "name": "Engineering Ethics",
+      "kind": "theory",
+      "duration": 1
+    }
+  ],
+  "days": [
+    {
+      "id": "mon",
+      "name": "Monday"
+    },
+    {
+      "id": "tue",
+      "name": "Tuesday"
+    },
+    {
+      "id": "wed",
+      "name": "Wednesday"
+    },
+    {
+      "id": "thu",
+      "name": "Thursday"
+    },
+    {
+      "id": "fri",
+      "name": "Friday"
+    }
+  ],
+  "periods": [
+    {
+      "id": "p1",
+      "name": "Period 1",
+      "start": "09:00",
+      "end": "10:00"
+    },
+    {
+      "id": "p2",
+      "name": "Period 2",
+      "start": "10:00",
+      "end": "11:00"
+    },
+    {
+      "id": "p3",
+      "name": "Period 3",
+      "start": "11:00",
+      "end": "12:00"
+    },
+    {
+      "id": "p4",
+      "name": "Period 4",
+      "start": "13:00",
+      "end": "14:00"
+    },
+    {
+      "id": "p5",
+      "name": "Period 5",
+      "start": "14:00",
+      "end": "15:00"
+    },
+    {
+      "id": "p6",
+      "name": "Period 6",
+      "start": "15:00",
+      "end": "16:00"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "C201",
+      "name": "Classroom 201",
+      "kind": "theory"
+    },
+    {
+      "id": "C203",
+      "name": "Classroom 203",
+      "kind": "theory"
+    },
+    {
+      "id": "CL1",
+      "name": "Engineering Lab 1",
+      "kind": "lab"
+    },
+    {
+      "id": "EL1",
+      "name": "Engineering Lab 2",
+      "kind": "lab"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "nair",
+      "name": "Dr. Priya Nair",
+      "subject_ids": [
+        "DS",
+        "DL"
+      ],
+      "availability": [
+        {
+          "day_id": "mon",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p6"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p6"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p6"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p6"
+        }
+      ]
+    },
+    {
+      "id": "rao",
+      "name": "Prof. Arjun Rao",
+      "subject_ids": [
+        "DB",
+        "DL"
+      ],
+      "availability": [
+        {
+          "day_id": "mon",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p6"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p6"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p6"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p6"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p4"
+        }
+      ]
+    },
+    {
+      "id": "iyer",
+      "name": "Dr. Meera Iyer",
+      "subject_ids": [
+        "SC",
+        "EL"
+      ],
+      "availability": [
+        {
+          "day_id": "mon",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p6"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p6"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p6"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p6"
+        }
+      ]
+    },
+    {
+      "id": "shah",
+      "name": "Prof. Rohan Shah",
+      "subject_ids": [
+        "DE",
+        "EL"
+      ],
+      "availability": [
+        {
+          "day_id": "mon",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p6"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p6"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p6"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p6"
+        }
+      ]
+    },
+    {
+      "id": "das",
+      "name": "Dr. Nisha Das",
+      "subject_ids": [
+        "MA"
+      ],
+      "availability": [
+        {
+          "day_id": "mon",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p6"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p6"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p6"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p6"
+        }
+      ]
+    },
+    {
+      "id": "menon",
+      "name": "Prof. Vikram Menon",
+      "subject_ids": [
+        "ES"
+      ],
+      "availability": [
+        {
+          "day_id": "mon",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "mon",
+          "period_id": "p6"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "tue",
+          "period_id": "p6"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "wed",
+          "period_id": "p6"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "thu",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p1"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p2"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p3"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p4"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p5"
+        },
+        {
+          "day_id": "fri",
+          "period_id": "p6"
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "batch_id": "cs-a",
+      "subject_id": "DS",
+      "sessions": 3
+    },
+    {
+      "batch_id": "cs-a",
+      "subject_id": "DB",
+      "sessions": 3
+    },
+    {
+      "batch_id": "cs-a",
+      "subject_id": "DL",
+      "sessions": 1
+    },
+    {
+      "batch_id": "cs-a",
+      "subject_id": "MA",
+      "sessions": 3
+    },
+    {
+      "batch_id": "cs-a",
+      "subject_id": "ES",
+      "sessions": 2
+    },
+    {
+      "batch_id": "cs-b",
+      "subject_id": "DS",
+      "sessions": 3
+    },
+    {
+      "batch_id": "cs-b",
+      "subject_id": "DB",
+      "sessions": 3
+    },
+    {
+      "batch_id": "cs-b",
+      "subject_id": "DL",
+      "sessions": 1
+    },
+    {
+      "batch_id": "cs-b",
+      "subject_id": "MA",
+      "sessions": 3
+    },
+    {
+      "batch_id": "cs-b",
+      "subject_id": "ES",
+      "sessions": 2
+    },
+    {
+      "batch_id": "ec-a",
+      "subject_id": "SC",
+      "sessions": 3
+    },
+    {
+      "batch_id": "ec-a",
+      "subject_id": "DE",
+      "sessions": 3
+    },
+    {
+      "batch_id": "ec-a",
+      "subject_id": "EL",
+      "sessions": 1
+    },
+    {
+      "batch_id": "ec-a",
+      "subject_id": "MA",
+      "sessions": 3
+    },
+    {
+      "batch_id": "ec-a",
+      "subject_id": "ES",
+      "sessions": 2
+    },
+    {
+      "batch_id": "ec-b",
+      "subject_id": "SC",
+      "sessions": 3
+    },
+    {
+      "batch_id": "ec-b",
+      "subject_id": "DE",
+      "sessions": 3
+    },
+    {
+      "batch_id": "ec-b",
+      "subject_id": "EL",
+      "sessions": 1
+    },
+    {
+      "batch_id": "ec-b",
+      "subject_id": "MA",
+      "sessions": 3
+    },
+    {
+      "batch_id": "ec-b",
+      "subject_id": "ES",
+      "sessions": 2
+    }
+  ]
+}
